@@ -6,11 +6,25 @@ body {
     line-height: 1.6;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+p, li {
+    text-align: justify;
+}
+
+
 .container {
     width: 90%;
     max-width: 900px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 5px;
 }
 
 /* === HEADER === */
